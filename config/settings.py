@@ -37,7 +37,7 @@ if RENDER_EXTERNAL_HOSTNAME:
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://*.onrender.com",
+    "https://ai-ice-breaker-generator.onrender.com",
 ]
 
 # ==========================================================

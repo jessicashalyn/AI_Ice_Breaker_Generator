@@ -147,11 +147,13 @@
 
 </div>
 
-<script>
+<form style="display:none;">
+    {% csrf_token %}
+</form>
 
+<script>
     const generateUrl = "{% url 'generate' %}";
     const downloadUrl = "{% url 'download' %}";
-
 </script>
 
 <script src="{% static 'js/script.js' %}"></script>

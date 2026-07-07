@@ -1,4 +1,5 @@
 from django.shortcuts import render
+from django.views.decorators.csrf import ensure_csrf_cookie
 from django.http import JsonResponse, HttpResponse
 
 import json
@@ -21,6 +22,7 @@ client = Groq(
 # HOME PAGE
 # ----------------------------------------------------
 
+@ensure_csrf_cookie
 def home(request):
     return render(request, "index.html")
 

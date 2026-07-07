@@ -43,7 +43,6 @@ generateBtn.addEventListener("click", async () => {
             headers: {
 
                 "Content-Type": "application/json",
-
                 "X-CSRFToken": getCookie("csrftoken")
 
             },
