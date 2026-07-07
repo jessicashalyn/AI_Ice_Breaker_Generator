@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ai-ice-breaker-generator
+    runtime: python
+
+    plan: free
+
+    buildCommand: "./build.sh"
+
+    startCommand: "gunicorn config.wsgi:application"
+
+    envVars:
+      - key: DEBUG
+        value: False
+
+      - key: SECRET_KEY
+        generateValue: true
+
+      - key: GROQ_API_KEY
+        sync: false

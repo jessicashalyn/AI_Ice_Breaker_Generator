@@ -1,0 +1,557 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================================
+   BODY
+========================================== */
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+    background:#050816;
+
+    color:#F8FAFC;
+
+    position:relative;
+
+}
+
+/* ==========================================
+   AURORA BACKGROUND
+========================================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 15% 20%,#00F5D455,transparent 35%),
+
+    radial-gradient(circle at 85% 10%,#8338EC55,transparent 35%),
+
+    radial-gradient(circle at 80% 80%,#FB560755,transparent 35%),
+
+    radial-gradient(circle at 25% 85%,#3A86FF55,transparent 40%);
+
+    filter:blur(90px);
+
+    animation:auroraMove 18s linear infinite;
+
+    z-index:-2;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(5,8,22,.45);
+
+    backdrop-filter:blur(80px);
+
+    z-index:-1;
+
+}
+
+@keyframes auroraMove{
+
+    0%{
+
+        transform:translate(0,0) scale(1);
+
+    }
+
+    50%{
+
+        transform:translate(-60px,45px) scale(1.2);
+
+    }
+
+    100%{
+
+        transform:translate(0,0) scale(1);
+
+    }
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container{
+
+    width:100%;
+
+    max-width:1200px;
+
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+    background:linear-gradient(
+    90deg,
+    #00F5D4,
+    #FFBE0B,
+    #FB5607,
+    #8338EC,
+    #3A86FF);
+
+   background-size:400%;
+
+background-clip:text;
+
+color:transparent;
+
+animation:gradientMove 8s linear infinite;
+
+}
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0%;
+
+    }
+
+    100%{
+
+        background-position:400%;
+
+    }
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#CBD5E1;
+
+    margin-bottom:40px;
+
+    font-size:1.1rem;
+
+}
+
+/* ==========================================
+   GLASS CARD
+========================================== */
+
+.glass-card{
+
+    background:rgba(17,24,39,.70);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(25px);
+
+    border-radius:28px;
+
+    padding:40px;
+
+    box-shadow:
+
+    0 15px 50px rgba(0,245,212,.18);
+
+    transition:.45s;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 20px 70px rgba(251,86,7,.35);
+
+}
+
+/* ==========================================
+   LABEL
+========================================== */
+
+label{
+
+    display:block;
+
+    margin-bottom:14px;
+
+    font-weight:600;
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+   FLOATING INPUT BOX
+========================================== */
+
+input{
+
+    width:100%;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border:none;
+
+    outline:none;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:17px;
+
+    transition:.4s;
+
+    border:2px solid transparent;
+
+}
+
+input::placeholder{
+
+    color:#CBD5E1;
+
+}
+
+input:hover{
+
+    transform:translateY(-3px);
+
+}
+
+input:focus{
+
+    border-color:#00F5D4;
+
+    box-shadow:
+
+    0 0 18px #00F5D4,
+
+    0 0 45px rgba(0,245,212,.35);
+
+    transform:scale(1.02);
+
+}
+
+/* ==========================================
+   NEON GRADIENT BUTTON
+========================================== */
+
+button{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    border-radius:18px;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    color:white;
+
+    background:linear-gradient(
+    135deg,
+    #00F5D4,
+    #3A86FF,
+    #8338EC,
+    #FB5607);
+
+    background-size:300%;
+
+    transition:.45s;
+
+    animation:gradientButton 6s linear infinite;
+
+    box-shadow:
+
+    0 0 18px rgba(58,134,255,.4);
+
+}
+
+@keyframes gradientButton{
+
+    0%{
+
+        background-position:0%;
+
+    }
+
+    100%{
+
+        background-position:300%;
+
+    }
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.03);
+
+    box-shadow:
+
+    0 0 20px #00F5D4,
+
+    0 0 35px #3A86FF,
+
+    0 0 60px #8338EC;
+
+}
+
+button:active{
+
+    transform:scale(.97);
+
+}
+
+/* ==========================================
+   LOADING
+========================================== */
+
+#loading{
+
+    display:none;
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    color:#00F5D4;
+
+    animation:pulse 1s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        opacity:.4;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:.4;
+
+    }
+
+}
+
+/* ==========================================
+   RESULT SECTION
+========================================== */
+
+#resultSection{
+
+    margin-top:45px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:28px;
+
+}
+
+/* ==========================================
+   FLOATING RESULT CARD
+========================================== */
+
+.result-card{
+
+    background:rgba(17,24,39,.70);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    border:1px solid rgba(255,255,255,.10);
+
+    transition:.45s;
+
+    animation:floatCard 4s ease-in-out infinite;
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 0 18px #00F5D4,
+
+    0 0 35px rgba(58,134,255,.35);
+
+}
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.result-card h2{
+
+    margin-bottom:18px;
+
+    color:#FFBE0B;
+
+    font-size:24px;
+
+}
+
+.result-card ul{
+
+    padding-left:22px;
+
+}
+
+.result-card li{
+
+    margin-bottom:12px;
+
+    color:#E2E8F0;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================
+   BUTTON GROUP
+========================================== */
+
+.button-group{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.button-group button{
+
+    flex:1;
+
+    min-width:180px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:2.5rem;
+
+    }
+
+    .glass-card{
+
+        padding:25px;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+}

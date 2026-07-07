@@ -1,0 +1,162 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Ice Breaker Generator</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="aurora"></div>
+
+<div class="container">
+
+    <h1>
+
+        🧩 AI Ice Breaker Generator
+
+    </h1>
+
+    <p class="subtitle">
+
+        Generate fun questions, engaging activities and exciting
+        team games for any event using AI.
+
+    </p>
+
+    <div class="glass-card">
+
+        <label>
+
+            Enter Your Event
+
+        </label>
+
+        <input
+
+            type="text"
+
+            id="event"
+
+            placeholder="Example : College Workshop"
+
+        >
+
+        <button id="generateBtn">
+
+            ✨ Generate Ice Breakers
+
+        </button>
+
+        <div id="loading">
+
+            🤖 AI is creating amazing ideas...
+
+        </div>
+
+    </div>
+
+    <div id="resultSection">
+
+        <div class="result-card">
+
+            <h2>
+
+                🎉 Fun Questions
+
+            </h2>
+
+            <ul id="questions">
+
+            </ul>
+
+        </div>
+
+        <div class="result-card">
+
+            <h2>
+
+                🤝 Activities
+
+            </h2>
+
+            <ul id="activities">
+
+            </ul>
+
+        </div>
+
+        <div class="result-card">
+
+            <h2>
+
+                🎲 Team Games
+
+            </h2>
+
+            <ul id="games">
+
+            </ul>
+
+        </div>
+
+                <div class="button-group">
+
+            <button id="copyBtn">
+
+                📋 Copy
+
+            </button>
+
+            <button id="downloadBtn">
+
+                📄 Download PDF
+
+            </button>
+
+            <button id="resetBtn">
+
+                🔄 Reset
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+    const generateUrl = "{% url 'generate' %}";
+    const downloadUrl = "{% url 'download' %}";
+
+</script>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+
+</html>
